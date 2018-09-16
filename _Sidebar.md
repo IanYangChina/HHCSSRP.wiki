@@ -15,3 +15,7 @@
 
 * [The ACO Algorithm]()
 * [The QL ALgorithm]()
+
+**Discussion**
+
+* [Discussion]()
