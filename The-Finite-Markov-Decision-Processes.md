@@ -1,5 +1,3 @@
-## Finite Markov Decision Processes
-
 The problem is hierarchically modeled by the MDPs as the exterior level, and the CCP-MOOP model as the interior level such that the CCP-MOOP model represents the criteria given above but only cares for one single route each time, and the MDPs represents a process during which a caregiver will be chosen as an input to the CCP-MOOP model at each state. Therefore, before it reaches the absorbing state which is either out of caregiver or out of demand, every single episode of the MDPs contains three events:
 * observe the current state which is practically some information about the available targets to visit.
 * take an action, that is, choose a caregiver.
