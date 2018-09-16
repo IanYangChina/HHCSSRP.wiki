@@ -9,7 +9,7 @@
 **Mathematical Model**
 
 * [The CCP-MOOP Model]()
-* [The MDPs Model]()
+* [The MDPs Model](https://github.com/IanYangChina/Q-learning---Ant-colony-optimization/wiki/The-Finite-Markov-Decision-Processes)
 
 **Algorithm**
 
