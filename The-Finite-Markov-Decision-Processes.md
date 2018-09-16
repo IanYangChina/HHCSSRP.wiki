@@ -14,7 +14,7 @@ Four elements of the MDPs are defined.
    * 5 d3 >= d2 >= d1
    * 6 no more demands
    * 7 no more nurses
-![](http://www.HostMath.com/Show.aspx?Code=%5Cfrac%7B-b%5Cpm%5Csqrt%7Bb%5E2-4ac%7D%7D%7B2a%7D)
+
 2. The action set depends on the instance that provides caregivers with different numbers at different skill levels.
    * 1, 2, 3, ..., n
 
