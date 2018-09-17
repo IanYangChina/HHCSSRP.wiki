@@ -2,11 +2,9 @@
 
 The project is my first attempt to build a reinforcement learning agent for solving complicated and large scale combinatorial optimisation problem. The target problem chosen for this project is a variant of the well-known Stochastic Vehicle Routing Problem with some complicated constraints. Basically, the task of such kind of problem is to assign a group of demands required by many customers to a group of vehicles with optimised cost, and this project aims to train an agent to make its own decisions generating a vehicle schedule plan.
 
-You can probably find more information you need within this Wiki. Please check the links below.
+You can probably find more information you need within this Wiki. 
 
-**Home**
-
-* [Home](https://github.com/IanYangChina/Q-learning---Ant-colony-optimization/wiki)
+Please check the links below.
 
 **Problem Description**
 
