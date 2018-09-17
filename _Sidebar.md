@@ -13,9 +13,9 @@
 
 **Algorithm**
 
-* [The ACO Algorithm]()
-* [The QL ALgorithm]()
+* [The ACO Algorithm](https://github.com/IanYangChina/An-algorithm-hibridized-by-Q-learning-and-Ant-Colony-Optimisation-to-solve-the-SVRP/wiki/Ant-Colony-Optimisation)
+* [The QL ALgorithm](https://github.com/IanYangChina/An-algorithm-hibridized-by-Q-learning-and-Ant-Colony-Optimisation-to-solve-the-SVRP/wiki/Q-Learning)
 
 **Discussion**
 
-* [Discussion]()
+* [Discussion](https://github.com/IanYangChina/An-algorithm-hibridized-by-Q-learning-and-Ant-Colony-Optimisation-to-solve-the-SVRP/wiki/Discussion)
