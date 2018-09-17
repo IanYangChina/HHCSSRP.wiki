@@ -1,10 +1,8 @@
 ## Welcome to the QLACO project wiki!
 
-The project aims to find a acceptable solution for a multi-nurse, multi-appointment home health care routing problem with stochastic service time and dense locations by Q Learning and Ant Colony Optimisation algorithm.
+The project is my first attempt to build a reinforcement learning agent for solving complicated and large scale combinatorial optimisation problem. The target problem chosen for this project is a variant of the well-known Stochastic Vehicle Routing Problem with some complicated constraints. Basically, the task of such kind of problem is to assign a group of demands required by many customers to a group of vehicles with optimised cost, and this project aims to train an agent to make its own decisions generating a vehicle schedule plan.
 
-You can probably find more information you need within this Wiki.
-
-Please check the links below.
+You can probably find more information you need within this Wiki. Please check the links below.
 
 **Home**
 
