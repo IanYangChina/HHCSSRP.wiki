@@ -1,6 +1,6 @@
 ## Welcome to the QLACO project wiki!
 
-The project is my first attempt to build a reinforcement learning agent for solving complicated and large scale combinatorial optimisation problem. The target problem chosen for this project is a variant of the well-known Stochastic Vehicle Routing Problem with some complicated constraints. Basically, the task of such kind of problem is to assign a group of demands required by many customers to a group of vehicles with optimised cost, and this project aims to train an agent to make its own decisions generating a vehicle schedule plan.
+The project is my first attempt to build a reinforcement learning agent for solving complicated and large scale combinatorial optimisation problem. The target problem chosen for this project is a variant of the well-known Stochastic Vehicle Routing Problem, the Stochastic Home Health Care Scheduling and Routing Problem. Basically, the task of this problem is to assign a group of demands required by many customers to a group of vehicles (or caregivers, nurses) with optimised cost, and this project aims to train an agent to make its own decisions generating a plan.
 
 You can probably find more information you need within this Wiki. 
 
