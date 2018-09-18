@@ -1,4 +1,4 @@
-The problem is hierarchically modeled by the MDPs as the exterior level, and the CCP-MOOP model as the interior level such that the CCP-MOOP model represents the criteria given above but only cares for one single route each time, and the MDPs represents a process during which a caregiver will be chosen as an input to the CCP-MOOP model at each state. Therefore, before it reaches the absorbing state which is either out of caregiver or out of demand, every single episode of the MDPs contains three events:
+The problem is hierarchically modeled by the MDPs as the exterior level, and the CCP model as the interior level such that the CCP model represents the criteria of scheduling but only cares for one single route each time, and the MDPs represents a process during which a caregiver will be chosen as an input to the CCP model at each state. Therefore, before it reaches the absorbing state which is either out of caregiver or out of demand, every single episode of the MDPs contains three events:
 * observe the current state which is practically some information about the available targets to visit.
 * take an action, that is, choose a caregiver.
 * observe the reward according to the solution given by the algorithm that solves the CCP-MOOP model.
@@ -16,11 +16,10 @@ Four elements of the MDPs are defined.
    * 7 no more nurses
 
 2. The action set depends on the instance that provides caregivers with different numbers at different skill levels.
-   * 1, 2, 3, ..., n
 
-3. The transition probability is not necessary to be precisely given since we will be applying Q Learning which is model free.
+3. The transition probability is not necessary to be defined since we will be applying Q Learning which is model free.
 
 4. The reward function is defined by the scalarisation of the two objectives.
-   * r = fd - ln(twt^6) + 50)
-   * in which fd is the number of fulfilled demands of the sub-solution, and twt is the total waiting time of the sub-solution.
-   * note that, the sub-solution is a route given by the algorithm that solves the CCP-MOOP.
+   * ![](https://latex.codecogs.com/gif.latex?R%28s%2C%20a%29%3D%5CDelta%20d_%7Bs%2C%20a%7D-6%5Ccdot%20ln%28w_%7Bs%2C%20a%7D%29&plus;50)
+   * in which ![](https://latex.codecogs.com/gif.latex?%5CDelta%20d_%7Bs%2C%20a%7D) is the number of fulfilled demands of the sub-solution, and ![](https://latex.codecogs.com/gif.latex?w_%7Bs%2C%20a%7D) is the total waiting time of the sub-solution.
+   * note that, the sub-solution is a route given by the algorithm that solves the CCP.
