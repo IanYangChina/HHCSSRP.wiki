@@ -1,8 +1,6 @@
-The problem is formally named Home Health Care Scheduling and Routing Problem (HHCSRP) and has been studied for decades since 1998 (Cheng E et al 1998). It is actually a variant of the well-known Vehicle Routing Problem with some complicated constraints. Basically, the task is to assign a group of demands required by many elders to a group of caregivers with optimised cost. However, mathematical models, their objectives and constraints differ from research to research. As for this project, the model is a hybrid one that includes finite markov decision process (MDPs), chance constrained programming (CCP), and multi-objective optimisation programming (MOOP).
+The problem is formally named Home Health Care Scheduling and Routing Problem (HHCSRP) and has been studied for decades since 1998 (Cheng E et al 1998). It is actually a variant of the well-known Vehicle Routing Problem with some complicated constraints. Basically, the task is to assign a group of demands required by many elders to a group of caregivers with optimised cost. However, mathematical models, their objectives and constraints differ from research to research. As for this project, the model is a hybrid one that includes finite markov decision process (MDPs), chance constrained programming (CCP).
 
-**Objectives:**
-1. Maximize the fulfilled demands
-2. Minimize the total waiting cost
+**Objective:** Maximize the fulfilled demands
 
 **Criteria:**
 1. Each worker must start from and end at the HHC center, i.e., all of the routes must start and end at the same node.
