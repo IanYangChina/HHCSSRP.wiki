@@ -22,6 +22,6 @@ Four elements of the MDPs are defined.
 4. The discount factor was set to 0.9 in this project.
 
 5. The reward function is defined by the scalarisation of the two objectives.
-   * ![]((https://latex.codecogs.com/gif.latex?%5CDelta%20d_%7Bs%2C%20a%7D)
+   * ![](https://latex.codecogs.com/gif.latex?%5CDelta%20d_%7Bs%2C%20a%7D)
    * in which ![](https://latex.codecogs.com/gif.latex?%5CDelta%20d_%7Bs%2C%20a%7D) is the number of fulfilled demands of the sub-solution.
    * note that, the sub-solution is a route given by the algorithm that solves the CCP.
