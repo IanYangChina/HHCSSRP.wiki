@@ -1,7 +1,7 @@
 The problem is hierarchically modeled by the MDPs as the exterior level, and the CCP model as the interior level such that the CCP model represents the criteria of scheduling but only cares for one single route each time, and the MDPs represents a process during which a caregiver will be chosen as an input to the CCP model at each state. Therefore, before it reaches the absorbing state which is either out of caregiver or out of demand, every single episode of the MDPs contains three events:
 * observe the current state which is practically some information about the available targets to visit.
 * take an action, that is, choose a caregiver.
-* observe the reward according to the solution given by the algorithm that solves the CCP-MOOP model.
+* observe the reward according to the solution given by the algorithm that solves the CCP model.
 
 Four elements of the MDPs are defined.
 
@@ -21,7 +21,6 @@ Four elements of the MDPs are defined.
 
 4. The discount factor was set to 0.9 in this project.
 
-5. The reward function is defined by the scalarisation of the two objectives.
-   * ![](https://latex.codecogs.com/gif.latex?R%28s%2C%20a%29%3D%5CDelta%20d_%7Bsa%7D)
+5. The reward function is * ![](https://latex.codecogs.com/gif.latex?R%28s%2C%20a%29%3D%5CDelta%20d_%7Bsa%7D)
    * in which ![](https://latex.codecogs.com/gif.latex?%5CDelta%20d_%7Bs%2C%20a%7D) is the number of fulfilled demands of the sub-solution.
    * note that, the sub-solution is a route given by the algorithm that solves the CCP.
