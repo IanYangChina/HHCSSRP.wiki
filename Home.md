@@ -6,20 +6,22 @@ You can probably find more information you need within this Wiki.
 
 Please check the links below.
 
+P.S. I'm sorry the Wiki has not yet been completed due my lack of time. Hopefully I can fill the blank before Sep. 2019.
+
 **Problem Description**
 
 * [The HHCSRP](https://github.com/IanYangChina/Q-learning---Ant-colony-optimization/wiki/The-Home-Health-Care-Scheduling-and-Routing-Problem)
 
 **Mathematical Model**
 
-* [The MDPs Model](https://github.com/IanYangChina/Q-learning---Ant-colony-optimization/wiki/The-Finite-Markov-Decision-Processes)
-* [The CCP Model](https://github.com/IanYangChina/Q-learning---Ant-colony-optimization/wiki/Stochastic-Multi-Objective-Optimisation-Model)
+* [The MDPs Model](https://github.com/IanYangChina/HHCSSRP/wiki/The-Finite-Markov-Decision-Processes)
+* [The CCP Model](https://github.com/IanYangChina/HHCSSRP/wiki/Chance-Constrained-Programming-Model)
 
 **Algorithm**
 
-* [The ACO Algorithm](https://github.com/IanYangChina/An-algorithm-hibridized-by-Q-learning-and-Ant-Colony-Optimisation-to-solve-the-SVRP/wiki/Ant-Colony-Optimisation)
-* [The QL ALgorithm](https://github.com/IanYangChina/An-algorithm-hibridized-by-Q-learning-and-Ant-Colony-Optimisation-to-solve-the-SVRP/wiki/Q-Learning)
+* [The ACO Algorithm](https://github.com/IanYangChina/HHCSSRP/wiki/Ant-Colony-Optimisation)
+* [The QL ALgorithm](https://github.com/IanYangChina/HHCSSRP/wiki/Q-Learning)
 
 **Discussion**
 
-* [Discussion](https://github.com/IanYangChina/An-algorithm-hibridized-by-Q-learning-and-Ant-Colony-Optimisation-to-solve-the-SVRP/wiki/Discussion)
+* [Discussion](https://github.com/IanYangChina/HHCSSRP/wiki/Discussion)
