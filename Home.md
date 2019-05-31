@@ -19,9 +19,9 @@ P.S. I'm sorry the Wiki has not yet been completed due my lack of time. Hopefull
 
 **Algorithm**
 
-* [The ACO Algorithm](https://github.com/IanYangChina/HHCSSRP/wiki/Ant-Colony-Optimisation)
-* [The QL ALgorithm](https://github.com/IanYangChina/HHCSSRP/wiki/Q-Learning)
+* [The ACO Algorithm - empty for now](https://github.com/IanYangChina/HHCSSRP/wiki/Ant-Colony-Optimisation)
+* [The QL ALgorithm - empty for now](https://github.com/IanYangChina/HHCSSRP/wiki/Q-Learning)
 
 **Discussion**
 
-* [Discussion](https://github.com/IanYangChina/HHCSSRP/wiki/Discussion)
+* [Discussion - empty for now](https://github.com/IanYangChina/HHCSSRP/wiki/Discussion)
