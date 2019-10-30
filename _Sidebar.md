@@ -4,9 +4,9 @@
 
 **Problem Description**
 
-* [The HHCSRP](https://github.com/IanYangChina/Q-learning---Ant-colony-optimization/wiki/The-Home-Health-Care-Scheduling-and-Routing-Problem)
+* [The HHCSRP](https://github.com/IanYangChina/SHHCSRP/wiki/The-Home-Health-Care-Scheduling-and-Routing-Problem)
 
 **Mathematical Model**
 
-* [The MDPs Model](https://github.com/IanYangChina/Q-learning---Ant-colony-optimization/wiki/The-Finite-Markov-Decision-Processes)
-* [The CCP Model](https://github.com/IanYangChina/An-algorithm-hibridized-by-Q-learning-and-Ant-Colony-Optimisation-to-solve-the-SVRP/wiki/Chance-Constrained-Programming-Model)
+* [The MDPs Model](https://github.com/IanYangChina/SHHCSRP/wiki/The-Finite-Markov-Decision-Processes)
+* [The CCP Model](https://github.com/IanYangChina/SHHCSRP/wiki//Chance-Constrained-Programming-Model)
